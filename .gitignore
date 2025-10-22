@@ -1,0 +1,98 @@
+# IdentiPic - Git Ignore File
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb_checkpoints/
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Data Files (large files we don't want in git)
+data/raw/
+data/processed/
+data/augmented/
+data/splits/
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+
+# Model Files (too large for git)
+models/*.pth
+models/*.pt
+models/checkpoints/
+*.pth
+*.pt
+
+# Logs
+logs/
+*.log
+
+# Environment Variables
+.env
+.env.local
+
+# Temporary Files
+uploads/
+temp/
+tmp/
+*.tmp
+
+# Test Coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Documentation builds
+docs/_build/
+
+# Gradio cache
+gradio_cached_examples/
+flagged/
+
+# Documentation files (excluded per user request)
+*.md
+
