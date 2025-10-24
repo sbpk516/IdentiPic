@@ -1,98 +1,68 @@
-# IdentiPic - Git Ignore File
-
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-pip-wheel-metadata/
-share/python-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-MANIFEST
-
-# Virtual Environments
-venv/
-.venv/
-env/
-ENV/
-env.bak/
-venv.bak/
-
-# Jupyter Notebook
-.ipynb_checkpoints
-*.ipynb_checkpoints/
-
-# PyCharm
-.idea/
-
-# VS Code
-.vscode/
-
-# macOS
-.DS_Store
-.AppleDouble
-.LSOverride
-
-# Data Files (large files we don't want in git)
+# Data folders and images
 data/raw/
 data/processed/
 data/augmented/
 data/splits/
+data/splits_proper/
+data/test_photos/
+analysis_output/
+uploads/
+
+# Image files
 *.jpg
 *.jpeg
 *.png
 *.gif
 *.bmp
 *.tiff
+*.webp
 
-# Model Files (too large for git)
-models/*.pth
-models/*.pt
-models/checkpoints/
-*.pth
-*.pt
+# Markdown files
+*.md
+
+# Training logs and status
+training_logs.txt
+training_status.txt
+
+# Files with family member names
+*Balaji*
+*Sudha*
+*Raghav*
+*balaji*
+*sudha*
+*raghav*
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Model checkpoints (keep structure but not files)
+models/checkpoints/*.pth
+models/checkpoints_proper/*.pth
 
 # Logs
 logs/
 *.log
 
-# Environment Variables
-.env
-.env.local
-
-# Temporary Files
-uploads/
-temp/
-tmp/
+# Temporary files
 *.tmp
-
-# Test Coverage
-.coverage
-htmlcov/
-.pytest_cache/
-
-# Documentation builds
-docs/_build/
-
-# Gradio cache
-gradio_cached_examples/
-flagged/
-
-# Documentation files (excluded per user request)
-*.md
-
+*.temp

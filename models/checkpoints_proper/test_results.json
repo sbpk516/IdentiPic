@@ -1,0 +1,16 @@
+{
+  "test_accuracy": 83.33333333333333,
+  "test_correct": 20,
+  "test_total": 24,
+  "best_val_accuracy": 100.0,
+  "best_epoch": 18,
+  "config": {
+    "epochs": 25,
+    "batch_size": 32,
+    "lr": 0.001,
+    "num_workers": 4,
+    "splits_dir": "data/splits_proper",
+    "output_dir": "models/checkpoints_proper",
+    "unfreeze": false
+  }
+}

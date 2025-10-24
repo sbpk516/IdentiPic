@@ -117,8 +117,10 @@ def process_person_directory(person_dir, mtcnn, output_dir):
     skipped = 0
     
     # Process each image with progress bar
-    for img_file in tqdm(image_files, desc=f"   {person_name}", ncols=80):
-        output_file = output_person_dir / img_file.name
+    for idx, img_file in enumerate(tqdm(image_files, desc=f"   {person_name}", ncols=80), 1):
+        # Create standardized filename: personname_001.jpg, personname_002.jpg, etc.
+        standardized_name = f"{person_name.lower()}_{idx:03d}.jpg"
+        output_file = output_person_dir / standardized_name
         
         # Skip if already processed
         if output_file.exists():

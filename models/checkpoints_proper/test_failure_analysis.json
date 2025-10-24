@@ -1,0 +1,263 @@
+{
+  "summary": {
+    "total_images": 24,
+    "correct": 20,
+    "failed": 4,
+    "accuracy": 83.33333333333334
+  },
+  "results": [
+    {
+      "image_path": "data/splits_proper/test/BalajiS/balaji_002.jpg",
+      "image_name": "balaji_002.jpg",
+      "ground_truth": "BalajiS",
+      "ground_truth_idx": 0,
+      "predicted": "BalajiS",
+      "predicted_idx": 0,
+      "confidence": 0.5727778673171997,
+      "is_correct": true
+    },
+    {
+      "image_path": "data/splits_proper/test/BalajiS/balaji_009.jpg",
+      "image_name": "balaji_009.jpg",
+      "ground_truth": "BalajiS",
+      "ground_truth_idx": 0,
+      "predicted": "SudhaJ",
+      "predicted_idx": 2,
+      "confidence": 0.8752061128616333,
+      "is_correct": false
+    },
+    {
+      "image_path": "data/splits_proper/test/BalajiS/balaji_010.jpg",
+      "image_name": "balaji_010.jpg",
+      "ground_truth": "BalajiS",
+      "ground_truth_idx": 0,
+      "predicted": "SudhaJ",
+      "predicted_idx": 2,
+      "confidence": 0.4964936673641205,
+      "is_correct": false
+    },
+    {
+      "image_path": "data/splits_proper/test/BalajiS/balaji_029.jpg",
+      "image_name": "balaji_029.jpg",
+      "ground_truth": "BalajiS",
+      "ground_truth_idx": 0,
+      "predicted": "BalajiS",
+      "predicted_idx": 0,
+      "confidence": 0.8370701670646667,
+      "is_correct": true
+    },
+    {
+      "image_path": "data/splits_proper/test/BalajiS/balaji_034.jpg",
+      "image_name": "balaji_034.jpg",
+      "ground_truth": "BalajiS",
+      "ground_truth_idx": 0,
+      "predicted": "BalajiS",
+      "predicted_idx": 0,
+      "confidence": 0.9763150215148926,
+      "is_correct": true
+    },
+    {
+      "image_path": "data/splits_proper/test/BalajiS/balaji_038.jpg",
+      "image_name": "balaji_038.jpg",
+      "ground_truth": "BalajiS",
+      "ground_truth_idx": 0,
+      "predicted": "BalajiS",
+      "predicted_idx": 0,
+      "confidence": 0.9456857442855835,
+      "is_correct": true
+    },
+    {
+      "image_path": "data/splits_proper/test/RaghavB/raghav_008.jpg",
+      "image_name": "raghav_008.jpg",
+      "ground_truth": "RaghavB",
+      "ground_truth_idx": 1,
+      "predicted": "RaghavB",
+      "predicted_idx": 1,
+      "confidence": 0.8755025267601013,
+      "is_correct": true
+    },
+    {
+      "image_path": "data/splits_proper/test/RaghavB/raghav_010.jpg",
+      "image_name": "raghav_010.jpg",
+      "ground_truth": "RaghavB",
+      "ground_truth_idx": 1,
+      "predicted": "RaghavB",
+      "predicted_idx": 1,
+      "confidence": 0.9800249934196472,
+      "is_correct": true
+    },
+    {
+      "image_path": "data/splits_proper/test/RaghavB/raghav_021.jpg",
+      "image_name": "raghav_021.jpg",
+      "ground_truth": "RaghavB",
+      "ground_truth_idx": 1,
+      "predicted": "RaghavB",
+      "predicted_idx": 1,
+      "confidence": 0.9989759922027588,
+      "is_correct": true
+    },
+    {
+      "image_path": "data/splits_proper/test/RaghavB/raghav_030.jpg",
+      "image_name": "raghav_030.jpg",
+      "ground_truth": "RaghavB",
+      "ground_truth_idx": 1,
+      "predicted": "RaghavB",
+      "predicted_idx": 1,
+      "confidence": 0.9998650550842285,
+      "is_correct": true
+    },
+    {
+      "image_path": "data/splits_proper/test/RaghavB/raghav_042.jpg",
+      "image_name": "raghav_042.jpg",
+      "ground_truth": "RaghavB",
+      "ground_truth_idx": 1,
+      "predicted": "RaghavB",
+      "predicted_idx": 1,
+      "confidence": 0.9997586607933044,
+      "is_correct": true
+    },
+    {
+      "image_path": "data/splits_proper/test/RaghavB/raghav_060.jpg",
+      "image_name": "raghav_060.jpg",
+      "ground_truth": "RaghavB",
+      "ground_truth_idx": 1,
+      "predicted": "RaghavB",
+      "predicted_idx": 1,
+      "confidence": 0.9910796284675598,
+      "is_correct": true
+    },
+    {
+      "image_path": "data/splits_proper/test/RaghavB/raghav_069.jpg",
+      "image_name": "raghav_069.jpg",
+      "ground_truth": "RaghavB",
+      "ground_truth_idx": 1,
+      "predicted": "RaghavB",
+      "predicted_idx": 1,
+      "confidence": 0.9921790361404419,
+      "is_correct": true
+    },
+    {
+      "image_path": "data/splits_proper/test/RaghavB/raghav_096.jpg",
+      "image_name": "raghav_096.jpg",
+      "ground_truth": "RaghavB",
+      "ground_truth_idx": 1,
+      "predicted": "RaghavB",
+      "predicted_idx": 1,
+      "confidence": 0.9999500513076782,
+      "is_correct": true
+    },
+    {
+      "image_path": "data/splits_proper/test/RaghavB/raghav_100.jpg",
+      "image_name": "raghav_100.jpg",
+      "ground_truth": "RaghavB",
+      "ground_truth_idx": 1,
+      "predicted": "RaghavB",
+      "predicted_idx": 1,
+      "confidence": 0.9969478249549866,
+      "is_correct": true
+    },
+    {
+      "image_path": "data/splits_proper/test/RaghavB/raghav_106.jpg",
+      "image_name": "raghav_106.jpg",
+      "ground_truth": "RaghavB",
+      "ground_truth_idx": 1,
+      "predicted": "RaghavB",
+      "predicted_idx": 1,
+      "confidence": 0.9998711347579956,
+      "is_correct": true
+    },
+    {
+      "image_path": "data/splits_proper/test/SudhaJ/sudha_007.jpg",
+      "image_name": "sudha_007.jpg",
+      "ground_truth": "SudhaJ",
+      "ground_truth_idx": 2,
+      "predicted": "RaghavB",
+      "predicted_idx": 1,
+      "confidence": 0.6857088804244995,
+      "is_correct": false
+    },
+    {
+      "image_path": "data/splits_proper/test/SudhaJ/sudha_008.jpg",
+      "image_name": "sudha_008.jpg",
+      "ground_truth": "SudhaJ",
+      "ground_truth_idx": 2,
+      "predicted": "SudhaJ",
+      "predicted_idx": 2,
+      "confidence": 0.9995760321617126,
+      "is_correct": true
+    },
+    {
+      "image_path": "data/splits_proper/test/SudhaJ/sudha_025.jpg",
+      "image_name": "sudha_025.jpg",
+      "ground_truth": "SudhaJ",
+      "ground_truth_idx": 2,
+      "predicted": "SudhaJ",
+      "predicted_idx": 2,
+      "confidence": 0.9853576421737671,
+      "is_correct": true
+    },
+    {
+      "image_path": "data/splits_proper/test/SudhaJ/sudha_028.jpg",
+      "image_name": "sudha_028.jpg",
+      "ground_truth": "SudhaJ",
+      "ground_truth_idx": 2,
+      "predicted": "RaghavB",
+      "predicted_idx": 1,
+      "confidence": 0.9950587749481201,
+      "is_correct": false
+    },
+    {
+      "image_path": "data/splits_proper/test/SudhaJ/sudha_031.jpg",
+      "image_name": "sudha_031.jpg",
+      "ground_truth": "SudhaJ",
+      "ground_truth_idx": 2,
+      "predicted": "SudhaJ",
+      "predicted_idx": 2,
+      "confidence": 0.9941152334213257,
+      "is_correct": true
+    },
+    {
+      "image_path": "data/splits_proper/test/SudhaJ/sudha_036.jpg",
+      "image_name": "sudha_036.jpg",
+      "ground_truth": "SudhaJ",
+      "ground_truth_idx": 2,
+      "predicted": "SudhaJ",
+      "predicted_idx": 2,
+      "confidence": 0.9907949566841125,
+      "is_correct": true
+    },
+    {
+      "image_path": "data/splits_proper/test/SudhaJ/sudha_054.jpg",
+      "image_name": "sudha_054.jpg",
+      "ground_truth": "SudhaJ",
+      "ground_truth_idx": 2,
+      "predicted": "SudhaJ",
+      "predicted_idx": 2,
+      "confidence": 0.711414098739624,
+      "is_correct": true
+    },
+    {
+      "image_path": "data/splits_proper/test/SudhaJ/sudha_055.jpg",
+      "image_name": "sudha_055.jpg",
+      "ground_truth": "SudhaJ",
+      "ground_truth_idx": 2,
+      "predicted": "SudhaJ",
+      "predicted_idx": 2,
+      "confidence": 0.9652641415596008,
+      "is_correct": true
+    }
+  ],
+  "confusion_matrix": {
+    "BalajiS": {
+      "BalajiS": 4,
+      "SudhaJ": 2
+    },
+    "RaghavB": {
+      "RaghavB": 10
+    },
+    "SudhaJ": {
+      "RaghavB": 2,
+      "SudhaJ": 6
+    }
+  }
+}

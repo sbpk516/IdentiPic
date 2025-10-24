@@ -76,6 +76,10 @@ def identify_people(image, min_detection_conf=0.9, unknown_threshold=0.85, show_
         det_conf = result['detection_confidence'] * 100
         color_name = result['color_name']
         
+        # Get additional decision factors
+        raw_score = result.get('raw_score', 'N/A')
+        quality_pass = result.get('is_quality_pass', 'N/A')
+        
         # Add color emoji for visual reference
         color_emoji = {
             'Red': '🔴',
@@ -86,12 +90,22 @@ def identify_people(image, min_detection_conf=0.9, unknown_threshold=0.85, show_
         }.get(color_name, '⚪')
         
         results_text += f"{color_emoji} **Face {i} ({color_name} box): {name}**\n"
-        results_text += f"   • Classification confidence: {conf:.1f}%\n"
+        results_text += f"   📊 **Decision Factors:**\n"
+        results_text += f"   • Softmax confidence: {conf:.1f}% (threshold: 80%)\n"
+        results_text += f"   • Raw score (feature quality): {raw_score:.3f} (threshold: 2.3)\n"
+        results_text += f"   • Feature quality pass: {quality_pass}\n"
         results_text += f"   • Detection confidence: {det_conf:.1f}%\n"
         
-        # Add warning for low confidence
-        if conf < 80:
-            results_text += f"   • ⚠️ Low confidence - may be incorrect or Unknown person\n"
+        # Decision explanation
+        if name == "Unknown":
+            if conf < 80:
+                results_text += f"   🎯 **Decision:** Unknown (softmax confidence {conf:.1f}% < 80%)\n"
+            elif not quality_pass:
+                results_text += f"   🎯 **Decision:** Unknown (raw score {raw_score:.3f} < 2.3)\n"
+            else:
+                results_text += f"   🎯 **Decision:** Unknown (both checks failed)\n"
+        else:
+            results_text += f"   🎯 **Decision:** {name} (both checks passed)\n"
         
         results_text += "\n"
     

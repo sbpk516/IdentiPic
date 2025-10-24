@@ -25,8 +25,8 @@ class FaceIdentifier:
     
     def __init__(
         self,
-        model_path='models/checkpoints/best_model.pth',
-        metadata_path='data/splits/metadata.json',
+        model_path='models/checkpoints_proper/best_model.pth',
+        metadata_path='data/splits_proper/metadata.json',
         device=None
     ):
         """
@@ -128,7 +128,7 @@ class FaceIdentifier:
         
         return boxes, probs
     
-    def classify_face(self, face_image, unknown_threshold=0.80):
+    def classify_face(self, face_image, unknown_threshold=0.80, use_feature_quality=True):
         """
         Classify a single face image.
         
@@ -136,9 +136,11 @@ class FaceIdentifier:
             face_image: PIL Image of face
             unknown_threshold: Minimum confidence to classify as known person (0-1)
                               If confidence < threshold, returns "Unknown"
+            use_feature_quality: If True, also check if input is similar to training data
             
         Returns:
-            dict: {'class_idx': int, 'class_name': str, 'confidence': float}
+            dict: {'class_idx': int, 'class_name': str, 'confidence': float, 
+                   'raw_score': float, 'is_quality_pass': bool}
         """
         # Preprocess
         face_tensor = self.transform(face_image).unsqueeze(0).to(self.device)
@@ -152,8 +154,22 @@ class FaceIdentifier:
         pred_class = pred_class.item()
         confidence = confidence.item()
         
-        # Check if confidence is below threshold
-        if confidence < unknown_threshold:
+        # Get raw score (before softmax) - this indicates feature match quality
+        raw_score = output.max(1)[0].item()
+        
+        # Feature quality check: If raw score is too low, input is likely garbage
+        # Real family faces typically have raw scores > 2.3
+        # Strangers/garbage typically have raw scores < 2.0
+        # This is a balance: too high (2.6) rejects real family, too low (2.0) accepts strangers
+        RAW_SCORE_THRESHOLD = 2.3
+        is_quality_pass = raw_score >= RAW_SCORE_THRESHOLD
+        
+        # Determine class name
+        if use_feature_quality and not is_quality_pass:
+            # Raw score too low - likely not a real face or not similar to training data
+            class_name = "Unknown"
+        elif confidence < unknown_threshold:
+            # Softmax confidence too low
             class_name = "Unknown"
         else:
             class_name = self.idx_to_class[pred_class]
@@ -161,7 +177,9 @@ class FaceIdentifier:
         return {
             'class_idx': pred_class,
             'class_name': class_name,
-            'confidence': confidence
+            'confidence': confidence,
+            'raw_score': raw_score,
+            'is_quality_pass': is_quality_pass
         }
     
     def identify_faces(self, image, min_confidence=0.9, unknown_threshold=0.80):
@@ -225,7 +243,9 @@ class FaceIdentifier:
                 'detection_confidence': float(det_prob),
                 'class_name': classification['class_name'],
                 'classification_confidence': classification['confidence'],
-                'class_idx': classification['class_idx']
+                'class_idx': classification['class_idx'],
+                'raw_score': classification.get('raw_score', 0.0),
+                'is_quality_pass': classification.get('is_quality_pass', False)
             }
             
             results.append(result)
